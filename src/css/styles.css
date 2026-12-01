@@ -1,8 +1,7 @@
-/* Fonts: Poppins */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 body {
-    background: linear-gradient(45deg, rgb(245, 242, 242), rgb(8, 6, 0));
+    background: linear-gradient(45deg, black, crimson);
     color: #fffc;
     font-family: Poppins;
     font-weight: 400;
@@ -10,11 +9,14 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100dvh;
+
     nav.back {
         position: fixed;
         top: 1rem;
         left: 1rem;
-        a:link, a:visited {
+
+        a:link,
+        a:visited {
             background-color: #fff3;
             border: 2px solid white;
             border-radius: 50%;
@@ -27,14 +29,17 @@ body {
             color: white;
             transform: scale(0.8);
             transition: all 0.4s ease-out;
+
             &:hover {
                 transform: scale(1);
             }
         }
     }
+
     &.css {
         background: linear-gradient(45deg, black, #663399);
         background-attachment: fixed;
+
         main {
             header.mainmenu {
                 img {
@@ -42,14 +47,18 @@ body {
                     width: 200px;
                 }
             }
+
             menu.mainmenu {
                 margin-top: 2rem;
-                a:link, a:visited {
+
+                a:link,
+                a:visited {
                     span {
                         background-color: #663399;
                         height: 50px;
                         width: 50px;
                     }
+
                     aside {
                         h4 {
                             font-size: 1.2rem;
@@ -58,8 +67,10 @@ body {
                 }
             }
         }
+
         section {
             margin: 2rem auto;
+
             h2.subtitle {
                 color: #ab7dd9;
                 border-bottom: 2px dotted #ab7dd9;
@@ -67,27 +78,33 @@ body {
             }
         }
     }
+
     &.emmet {
         background: linear-gradient(45deg, black, #7acb16);
         background-attachment: fixed;
+
         section {
             h2.subtitle {
                 color: #7acb16;
                 border-bottom: 2px dotted #7acb16;
                 padding-bottom: 0.4rem;
+
                 small {
                     color: #fff;
                     font-size: 0.9rem;
                     font-weight: 400;
                 }
             }
+
             h3 {
                 color: #7acb16;
                 margin: 0;
             }
+
             p {
                 font-size: 1.2rem;
             }
+
             xmp {
                 background-color: #0009;
                 border-radius: 8px;
@@ -96,8 +113,10 @@ body {
             }
         }
     }
+
     &.html {
         background: linear-gradient(45deg, black, #e44d26);
+
         main {
             header.mainmenu {
                 img {
@@ -105,14 +124,18 @@ body {
                     width: 200px;
                 }
             }
+
             menu.mainmenu {
                 margin-top: 2rem;
-                a:link, a:visited {
+
+                a:link,
+                a:visited {
                     span {
                         background-color: #e44d26;
                         height: 50px;
                         width: 50px;
                     }
+
                     aside {
                         h4 {
                             font-size: 1.2rem;
@@ -121,6 +144,7 @@ body {
                 }
             }
         }
+
         section {
             h2.subtitle {
                 color: #e44d26;
@@ -129,21 +153,25 @@ body {
             }
         }
     }
+
     main {
         background: linear-gradient(#0006, #0000);
         border-radius: 0.4rem;
         padding: 1rem;
+
         header.mainmenu {
             &.internal {
                 h1 {
                     font-size: 2rem;
                 }
+
                 img {
                     border: 2px solid #fff9;
                     height: 100px;
                     width: 100px;
                 }
             }
+
             h1 {
                 font-size: 3.6rem;
                 border-bottom: 2px solid #fffc;
@@ -151,6 +179,7 @@ body {
                 text-align: center;
                 margin: 1rem 0;
             }
+
             img {
                 height: 280px;
                 width: 280px;
@@ -160,6 +189,7 @@ body {
                 margin: 2rem auto;
                 border-radius: 50%;
             }
+
             h2 {
                 font-size: 1.2rem;
                 font-weight: 500;
@@ -167,13 +197,16 @@ body {
                 text-transform: uppercase;
                 margin: 0;
             }
+
             h3 {
                 font-size: 1rem;
                 font-weight: 300;
                 text-align: center;
                 margin: 0;
             }
-            h4, h5 {
+
+            h4,
+            h5 {
                 font-size: 0.8rem;
                 color: #fff9;
                 font-weight: 200;
@@ -181,6 +214,7 @@ body {
                 margin: 0;
             }
         }
+
         menu.mainmenu {
             display: flex;
             flex-direction: column;
@@ -188,7 +222,9 @@ body {
             justify-content: center;
             padding: 0;
             align-items: center;
-            a:link, a:visited {
+
+            a:link,
+            a:visited {
                 color: #fffc;
                 border-radius: 5rem;
                 background-color: #fff9;
@@ -198,10 +234,12 @@ body {
                 padding: 0.6rem;
                 text-decoration: none;
                 transition: all 0.4s ease-in;
+
                 &:hover {
                     background-color: #fffc;
                     transform: scale(1.04);
                 }
+
                 span {
                     background-color: crimson;
                     border-radius: 50%;
@@ -212,6 +250,7 @@ body {
                     height: 60px;
                     width: 60px;
                 }
+
                 aside {
                     color: #000c;
                     margin-left: 0.6rem;
@@ -219,11 +258,13 @@ body {
                     justify-content: center;
                     align-items: start;
                     flex-direction: column;
+
                     h4 {
                         margin: 0;
                         font-size: 1.4rem;
                         font-weight: 400;
                     }
+
                     small {
                         color: #0009;
                         font-size: 0.7rem;
@@ -232,6 +273,7 @@ body {
                 }
             }
         }
+
         section {
             background-color: #0009;
             border-radius: 0.4rem;
@@ -239,6 +281,49 @@ body {
             padding: 0.8rem;
             min-height: 200px;
             width: 380px;
+        }
+    }
+
+    &.js {
+        background: linear-gradient(45deg, black, #f0db4f);
+        background-attachment: fixed;
+
+        main {
+            header.mainmenu {
+                img {
+                    height: 200px;
+                    width: 200px;
+                }
+            }
+
+            menu.mainmenu {
+                margin-top: 2rem;
+
+                a:link,
+                a:visited {
+                    span {
+                        background-color: #f0db4f;
+                        height: 50px;
+                        width: 50px;
+                    }
+
+                    aside {
+                        h4 {
+                            font-size: 1.2rem;
+                        }
+                    }
+                }
+            }
+        }
+
+        section {
+            margin: 2rem auto;
+
+            h2.subtitle {
+                color: #f0db4f;
+                border-bottom: 2px dotted #f0db4f;
+                padding-bottom: 0.4rem;
+            }
         }
     }
 }
